@@ -5,7 +5,7 @@ sends reminders, reads free-text replies with Gemini (**AI reads, code decides**
 a quote from the reply), enforces the seating rules, and at close emails the host a final
 headcount with a receipt for every seat. It never contacts the caterer.
 
-**Live:** https://basil-brass-headcount-xi.vercel.app · **Accuracy:** [/evals](https://basil-brass-headcount-xi.vercel.app/evals) · **Status:** [/api/health](https://basil-brass-headcount-xi.vercel.app/api/health)
+**Live:** https://basil-brass-headcount-xi.vercel.app · **Demo video (2 min):** [/demo](https://basil-brass-headcount-xi.vercel.app/demo) · **Code:** https://github.com/krishhemani-source/basil-brass-headcount · **Accuracy:** [/evals](https://basil-brass-headcount-xi.vercel.app/evals) · **Status:** [/api/health](https://basil-brass-headcount-xi.vercel.app/api/health)
 
 ## How it works
 
