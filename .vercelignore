@@ -1,0 +1,10 @@
+# Never upload secrets, local data or personal test files.
+.env*
+!.env.example
+.pglite
+.next
+node_modules
+live-test
+*.bak
+video
+scripts/video

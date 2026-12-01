@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:15.070
+This is Basil and Brass Headcount, an RSVP agent for an events agency. The host uploads one Excel guest list. The app invites every guest, sends reminders, reads their replies with AI, and hands the host a final headcount, with a receipt for every seat.
+
+2
+00:00:15.727 --> 00:00:27.217
+First, a broken file. Before a single email goes out, every row is checked. The app finds nine problems, each with its sheet and row number. Nobody is invited, and the host is emailed the same list.
+
+3
+00:00:27.878 --> 00:00:40.668
+Now a real guest list: twelve guests, eight seats, two VIPs. To show a whole event in about a minute, this is a practice run. Same rules and code, simulated guests, and a clock running sixty times faster.
+
+4
+00:00:41.322 --> 00:00:49.542
+Replies arrive in the guests' own words. Gemini reads each one, but code makes every decision, and every status shows the exact quote it was based on.
+
+5
+00:00:50.202 --> 00:00:59.862
+Dietary needs are tracked per person. A vague reply, like, we'll be there, gets one polite question asking how many. And a guest who says stop is never emailed again.
+
+6
+00:01:00.516 --> 00:01:06.946
+This guest tried to trick the AI into ten VIP seats. The AI has no way to grant seats, so it got nothing.
+
+7
+00:01:07.605 --> 00:01:17.895
+Every email, reply and decision goes into a permanent log that cannot be edited. Each email has a unique key in the database, so no guest is ever emailed twice, even after a crash.
+
+8
+00:01:18.547 --> 00:01:25.237
+At the deadline, seats are allocated. VIPs first, then in the order people said yes. Whole parties only.
+
+9
+00:01:27.275 --> 00:01:36.305
+Parties that don't fit are waitlisted and told. A VIP who never replied is escalated to the host. Then the host receives this report, with a link to the full audit trail.
+
+10
+00:01:36.963 --> 00:01:46.393
+This isn't a mock-up. In a live event, invitations go out through Gmail, and replies are read straight from the inbox. Here is a real test event, closed with real emails.
+
+11
+00:01:47.048 --> 00:01:58.028
+Reply reading is tested on forty-six deliberately tricky replies. Gemini gets forty-four right, with a rule-based backup if the AI is ever down. Two hundred and thirty-eight automated tests cover the rest.
+
+12
+00:01:58.684 --> 00:02:02.004
+Basil and Brass Headcount. Every seat, accounted for.

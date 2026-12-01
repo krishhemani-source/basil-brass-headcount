@@ -1,0 +1,252 @@
+[
+  {
+    "file": "valid.xlsx",
+    "errors": [],
+    "warnings": [],
+    "note": "6 guests, EV-01, capacity 60, gap 15, window 45"
+  },
+  {
+    "file": "valid-quirks.xlsx",
+    "errors": [],
+    "warnings": [],
+    "note": "odd sheet/header spacing+case, hyperlinked email, blank row, vip y/FALSE/VIP/0, decimal gap"
+  },
+  {
+    "file": "warnings.xlsx",
+    "errors": [],
+    "warnings": [
+      "EXTRA_COLUMNS",
+      "NAME_MISSING",
+      "VIP_BLANK",
+      "MULTIPLE_EVENT_ROWS",
+      "WINDOW_LONG",
+      "NO_REMINDERS_FIT"
+    ],
+    "note": "proceeds with warnings"
+  },
+  {
+    "file": "err-not-xlsx.csv",
+    "errors": [
+      "FILE_NOT_XLSX"
+    ],
+    "warnings": [],
+    "note": "a CSV"
+  },
+  {
+    "file": "err-corrupt.xlsx",
+    "errors": [
+      "FILE_CORRUPT"
+    ],
+    "warnings": [],
+    "note": "valid file cut in half"
+  },
+  {
+    "file": "err-renamed-text.xlsx",
+    "errors": [
+      "FILE_CORRUPT"
+    ],
+    "warnings": [],
+    "note": "text file renamed to .xlsx"
+  },
+  {
+    "file": "err-empty.xlsx",
+    "errors": [
+      "FILE_EMPTY"
+    ],
+    "warnings": [],
+    "note": "0 bytes"
+  },
+  {
+    "file": "err-blank-workbook.xlsx",
+    "errors": [
+      "FILE_EMPTY"
+    ],
+    "warnings": [],
+    "note": "workbook with one blank sheet"
+  },
+  {
+    "file": "err-no-guests-sheet.xlsx",
+    "errors": [
+      "SHEET_MISSING"
+    ],
+    "warnings": [],
+    "note": "Guests sheet missing"
+  },
+  {
+    "file": "err-no-event-sheet.xlsx",
+    "errors": [
+      "SHEET_MISSING"
+    ],
+    "warnings": [],
+    "note": "Event sheet missing"
+  },
+  {
+    "file": "err-column-missing.xlsx",
+    "errors": [
+      "COLUMN_MISSING",
+      "COLUMN_MISSING"
+    ],
+    "warnings": [],
+    "note": "Guests lacks email; Event lacks venue_capacity"
+  },
+  {
+    "file": "err-guests-empty.xlsx",
+    "errors": [
+      "GUESTS_EMPTY"
+    ],
+    "warnings": [],
+    "note": "header only"
+  },
+  {
+    "file": "err-too-many-guests.xlsx",
+    "errors": [
+      "TOO_MANY_GUESTS"
+    ],
+    "warnings": [],
+    "note": "501 guests (D-22 cap)"
+  },
+  {
+    "file": "err-email-missing.xlsx",
+    "errors": [
+      "EMAIL_MISSING"
+    ],
+    "warnings": [],
+    "note": "G002 has no email (row 3)"
+  },
+  {
+    "file": "err-email-invalid.xlsx",
+    "errors": [
+      "EMAIL_INVALID"
+    ],
+    "warnings": [],
+    "note": "G003 bad email (row 4)"
+  },
+  {
+    "file": "err-guest-id-missing.xlsx",
+    "errors": [
+      "GUEST_ID_MISSING"
+    ],
+    "warnings": [],
+    "note": "row 5 no guest_id"
+  },
+  {
+    "file": "err-guest-id-duplicate.xlsx",
+    "errors": [
+      "GUEST_ID_DUPLICATE"
+    ],
+    "warnings": [],
+    "note": "row 6 reuses G001 (case-insensitive)"
+  },
+  {
+    "file": "err-email-duplicate.xlsx",
+    "errors": [
+      "EMAIL_DUPLICATE"
+    ],
+    "warnings": [],
+    "note": "row 7 reuses Neha's email"
+  },
+  {
+    "file": "err-vip-invalid.xlsx",
+    "errors": [
+      "VIP_INVALID"
+    ],
+    "warnings": [],
+    "note": "vip = maybe"
+  },
+  {
+    "file": "err-event-row-missing.xlsx",
+    "errors": [
+      "EVENT_ROW_MISSING"
+    ],
+    "warnings": [],
+    "note": "Event header only"
+  },
+  {
+    "file": "err-event-id-missing.xlsx",
+    "errors": [
+      "EVENT_ID_MISSING"
+    ],
+    "warnings": [],
+    "note": "subject must use [NO-EVENT-ID]"
+  },
+  {
+    "file": "err-host-email-missing.xlsx",
+    "errors": [
+      "HOST_EMAIL_MISSING"
+    ],
+    "warnings": [],
+    "note": "no rejection email possible"
+  },
+  {
+    "file": "err-host-email-invalid.xlsx",
+    "errors": [
+      "HOST_EMAIL_INVALID"
+    ],
+    "warnings": [],
+    "note": "no rejection email possible"
+  },
+  {
+    "file": "err-capacity-zero.xlsx",
+    "errors": [
+      "CAPACITY_INVALID"
+    ],
+    "warnings": [],
+    "note": "capacity 0"
+  },
+  {
+    "file": "err-capacity-decimal.xlsx",
+    "errors": [
+      "CAPACITY_INVALID"
+    ],
+    "warnings": [],
+    "note": "capacity 12.5"
+  },
+  {
+    "file": "err-capacity-text.xlsx",
+    "errors": [
+      "CAPACITY_INVALID"
+    ],
+    "warnings": [],
+    "note": "capacity \"sixty\""
+  },
+  {
+    "file": "err-capacity-negative.xlsx",
+    "errors": [
+      "CAPACITY_INVALID"
+    ],
+    "warnings": [],
+    "note": "capacity -5"
+  },
+  {
+    "file": "err-gap-invalid.xlsx",
+    "errors": [
+      "REMINDER_GAP_INVALID"
+    ],
+    "warnings": [],
+    "note": "gap 0"
+  },
+  {
+    "file": "err-window-invalid.xlsx",
+    "errors": [
+      "WINDOW_INVALID"
+    ],
+    "warnings": [],
+    "note": "window \"abc\""
+  },
+  {
+    "file": "err-many.xlsx",
+    "errors": [
+      "EMAIL_INVALID",
+      "GUEST_ID_DUPLICATE",
+      "VIP_INVALID",
+      "GUEST_ID_MISSING",
+      "EMAIL_MISSING",
+      "EVENT_ID_MISSING",
+      "CAPACITY_INVALID",
+      "REMINDER_GAP_INVALID",
+      "WINDOW_INVALID"
+    ],
+    "warnings": [],
+    "note": "nine problems reported in one response"
+  }
+]
