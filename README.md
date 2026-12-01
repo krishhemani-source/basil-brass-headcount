@@ -7,6 +7,10 @@ headcount with a receipt for every seat. It never contacts the caterer.
 
 **Live:** https://basil-brass-headcount-xi.vercel.app · **Demo video (2 min):** [/demo](https://basil-brass-headcount-xi.vercel.app/demo) · **Code:** https://github.com/krishhemani-source/basil-brass-headcount · **Accuracy:** [/evals](https://basil-brass-headcount-xi.vercel.app/evals) · **Status:** [/api/health](https://basil-brass-headcount-xi.vercel.app/api/health)
 
+> **Trying it quickly?** No setup needed: keep the event dashboard open and it moves the clock forward by itself
+> (reminders, reading replies, closing). For a full event in about a minute, choose **Practice run** on the home page.
+> The every-minute cron (cron-job.org → `/api/tick`) is only needed for live events nobody is watching.
+
 ## How it works
 
 1. **Upload** (`POST /api/events`): the file is validated (exact error codes, row numbers). A bad file
